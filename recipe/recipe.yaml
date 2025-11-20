@@ -1,6 +1,6 @@
 context:
   name: geoindex-rs
-  version: "0.2.0"
+  version: "0.2.1"
 
 package:
   name: "${{ name|lower }}"
@@ -8,10 +8,10 @@ package:
 
 source:
   url: https://github.com/kylebarron/geo-index/archive/refs/tags/py-v${{ version }}.tar.gz
-  sha256: 998ea59d04524deefc5bf587b2d3d581b4568ee753562d673002d3387abfad40
+  sha256: 152cd1c75bbeee26fe2cd0d1223c975662f36ecd0f8c3e94ab79f5cce99db582
 
 build:
-  number: 5
+  number: 0
   script:
     - ${{ PYTHON }} -m pip install ./python -vv
     - cargo-bundle-licenses --format yaml --output THIRDPARTY.yml
